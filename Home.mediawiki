@@ -16,9 +16,9 @@ GitHub is a code hosting platform for version control and collaboration. It lets
 
 This tutorial teaches you GitHub essentials like repositories, branches, commits, and pull requests. You’ll create your own Hello World repository and learn GitHub’s pull request workflow, a popular way to create and review code.
 
-No coding necessary
 
-To complete this tutorial, you need a GitHub.com account and Internet access. You don’t need to know how to code, use the command line, or install Git (the version control software GitHub is built on).
+
+To complete this tutorial, you need a GitHub.com account and Internet access. You don’t need to know how to code, use the command line, or install Git (the version control software [GitHub] is built on).
 
 Tip: Open this guide in a separate browser window (or tab) so you can see it while you complete the steps in the tutorial.
 
@@ -35,7 +35,7 @@ Write a short description.
 Select Initialize this repository with a README.
 new-repo-form
 
-Click Create repository. :tada:
+Click Create [repository] . :tada:
 
 
 Step 2. Create a Branch
@@ -45,6 +45,7 @@ By default your repository has one branch named master which is considered to be
 
 When you create a branch off the master branch, you’re making a copy, or snapshot, of master as it was at that point in time. If someone else made changes to the master branch while you were working on your branch, you could pull in those updates.
 
+[http://www github.com] 
 This diagram shows:
 
 The master branch
